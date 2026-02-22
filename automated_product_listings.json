@@ -1,0 +1,78 @@
+[
+    {
+        "title": "Stylish Navy Blue Checkered Men's Shirt",
+        "description": "Elevate your wardrobe with the Turtle Check Men Navy Blue Shirt, a perfect blend of style and comfort. This topwear features a classic checkered design in contrasting navy blue and white hues, making it a versatile addition for both casual and semi-formal occasions. Crafted from a premium cotton blend, it ensures breathable comfort that lasts all day. The shirt is tailored with attention to detail, including a button-up front, crisp collar, and neatly finished cuffs. Its modern fit enhances your silhouette while providing ease of movement. Pair it with jeans for a relaxed look or with trousers for a more polished ensemble. Update your collection with this must-have piece that embodies timeless sophistication.",
+        "features": [
+            "Navy blue and white checkered pattern",
+            "Premium cotton blend for all-day comfort",
+            "Classic button-up front with crisp collar",
+            "Neatly finished cuffs and modern fit",
+            "Versatile for casual and semi-formal wear",
+            "Easy to pair with jeans or trousers",
+            "Available in various sizes for the perfect fit"
+        ],
+        "keywords": "men's shirt, navy blue shirt, checkered shirt, casual wear, semi-formal shirt, comfortable topwear, stylish men's apparel, cotton blend shirt, button-up shirt, Turtle Check shirt"
+    },
+    {
+        "title": "Stylish Peter England Party Blue Jeans for Men",
+        "description": "Elevate your party ensemble with the Peter England Men Party Blue Jeans, the perfect blend of sophistication and style. Crafted from premium quality denim, these jeans feature a striking deep blue hue that's perfect for both casual outings and festive occasions. The classic five-pocket design offers convenience and versatility, while the modern slim-fit cut ensures a sleek silhouette. Expertly tailored to provide comfort without compromising on style, these jeans are designed to complement your dynamic lifestyle. Whether you're heading to a party or enjoying a casual dinner, these jeans are your go-to choice for unmistakable style.",
+        "features": [
+            "Premium quality denim material",
+            "Striking deep blue color",
+            "Classic five-pocket design",
+            "Modern slim-fit cut",
+            "Comfortable yet stylish",
+            "Versatile for casual and party wear",
+            "Durable stitching for long-lasting wear"
+        ],
+        "keywords": "Peter England, men\u2019s jeans, blue jeans, party jeans, slim fit jeans, casual wear, stylish jeans, denim, durable jeans, men\u2019s fashion, versatile jeans, premium quality denim, five-pocket jeans, sleek silhouette, elegant jeans"
+    },
+    {
+        "title": "Elegant Titan Women Silver Mesh Watch",
+        "description": "Elevate your accessory game with the Titan Women Silver Watch, a timeless masterpiece designed for the modern woman. This sophisticated watch features a sleek silver mesh band that complements any attire, from business professional to casual chic. The minimalist round dial, framed in polished silver, exudes elegance and simplicity. Its understated design is enhanced by subtle hour markers and gracefully tapered hands. Crafted with precision, this watch ensures durability and comfort for all-day wear. Whether you're dressing up for an event or going about your daily routine, the Titan Women Silver Watch is the perfect companion, adding a touch of class and sophistication to your ensemble.",
+        "features": [
+            "Sleek silver mesh band for a comfortable fit",
+            "Minimalist design with polished silver case",
+            "Subtle hour markers for easy time reading",
+            "Durable construction for everyday wear",
+            "Elegant round dial for a timeless look",
+            "Perfect for both casual and formal occasions",
+            "Water-resistant for peace of mind"
+        ],
+        "keywords": "women's watch, silver watch, Titan watch, elegant watch, minimalist watch, mesh band watch, timeless design, luxury accessory, fashion watch, durable watch, stylish timepiece, waterproof watch, casual chic"
+    },
+    {
+        "title": "Manchester United Black Track Pants for Men",
+        "description": "Step into comfort and style with the Manchester United Men's Solid Black Track Pants. Crafted for the devoted fan, these track pants are perfect for training sessions, casual outings, or cheering from the stands. Made from premium quality material, they offer a soft and breathable experience, ensuring unrivaled comfort all day long. Featuring a sleek solid black design, these track pants boast the iconic Manchester United emblem on the left leg, making it a must-have for true supporters. The drawstring waistband and elastic cuffs provide a snug fit, while the side pockets add practicality to your sporty look. Elevate your apparel with these officially licensed track pants, embodying the spirit and pride of Manchester United.",
+        "features": [
+            "Official Manchester United merchandise",
+            "Solid black color with iconic emblem",
+            "Comfortable drawstring waistband",
+            "Elastic cuffs for a secure fit",
+            "Breathable and durable material",
+            "Convenient side pockets",
+            "Ideal for casual and athletic use"
+        ],
+        "keywords": "Manchester United, track pants, men's apparel, black track pants, sporty bottomwear, fan merchandise, athletic wear, casual wear, comfortable track pants, elastic waistband, breathable fabric, club apparel, side pockets"
+    },
+    {
+        "title": "Stylish Puma Men\u2019s Grey Polo T-Shirt",
+        "description": "Elevate your casual wardrobe with the Puma Men Grey T-shirt, a perfect blend of style and comfort. Crafted from premium quality material, this polo-style tee offers superior breathability, making it ideal for any activity. The elegant grey hue complements any outfit, while the iconic Puma logo on the chest adds a sporty touch. Designed for the modern man, this T-shirt promises not only functionality but a timeless look that you'll reach for time and time again. Whether you're heading out for a casual day or engaging in light fitness routines, this topwear is your go-to choice. Pair it with jeans or shorts for an effortlessly cool ensemble. Experience the distinctive quality and design that Puma is known for.",
+        "features": [
+            "Premium quality fabric for breathability",
+            "Classic polo collar design",
+            "Versatile grey color for easy styling",
+            "Iconic Puma logo on the chest",
+            "Comfortable fit for all-day wear",
+            "Durable material withstood multiple washes",
+            "Ideal for casual outings or light activities"
+        ],
+        "keywords": "Puma t-shirt, grey polo shirt, men's casual wear, stylish topwear, breathable t-shirt, Puma apparel, men's fashion, classic polo, comfortable t-shirt, sportswear"
+    }
+]
+import kagglehub
+
+# Download latest version
+path = kagglehub.dataset_download("paramaggarwal/fashion-product-images-small")
+
+print("Path to dataset files:", path)
